@@ -1893,6 +1893,7 @@
     "test:parallels:windows": "bash scripts/e2e/parallels-windows-smoke.sh",
     "test:perf:budget": "node scripts/test-perf-budget.mjs",
     "test:perf:changed:bench": "node scripts/bench-test-changed.mjs",
+    "bench": "vitest bench --run --config vitest.bench.config.ts",
     "test:perf:groups": "node scripts/test-group-report.mjs",
     "test:perf:groups:compare": "node scripts/test-group-report.mjs --compare",
     "test:perf:hotspots": "node scripts/test-hotspots.mjs",
@@ -2017,6 +2018,7 @@
   },
   "devDependencies": {
     "@a2ui/lit": "0.10.0",
+    "@codspeed/vitest-plugin": "^5.7.1",
     "@copilotkit/aimock": "1.27.3",
     "@grammyjs/types": "3.27.3",
     "@lit-labs/signals": "0.3.0",
